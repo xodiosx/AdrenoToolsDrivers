@@ -10,7 +10,7 @@ base_workdir="$(pwd)"
 magiskdir="$workdir/turnip_module"
 ndkver="android-ndk-r29"
 ndk="$workdir/$ndkver/toolchains/llvm/prebuilt/linux-x86_64/bin"
-sdkver="34"
+sdkver="29"
 mesasrc="https://github.com/whitebelyash/mesa-unified"
 srcfolder="mesa"
 
